@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.local-*
+*.sqlite*
+*.tar
+*.log
+
+node_modules
