@@ -4,3 +4,6 @@
 
 [build.environment]
   NODE_VERSION = "24"
+  ARRIBADA_SITE_ORIGIN = "https://arribada.netlify.app"
+  ARRIBADA_PUBLIC_INDEX = "1"
+  ARRIBADA_API_ORIGIN = "https://arribada-api-lmx.treinador-jhonysmariani-941.workers.dev"
